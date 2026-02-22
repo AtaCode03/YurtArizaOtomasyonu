@@ -1,0 +1,38 @@
+﻿@page
+@model LoginModel
+@{
+    ViewData["Title"] = "Giriş Yap";
+}
+
+<div class="login-wrapper">
+    <div class="glass-card login-card">
+        <div class="login-icon">
+            <i class="fa-solid fa-lock"></i>
+        </div>
+        <h2>Hoş Geldiniz</h2>
+        <p class="subtitle">Yurt Arıza Takip Sistemine giriş yapın</p>
+
+        <form method="post">
+            <div class="form-group">
+                <label class="form-label">Kullanıcı Adı</label>
+                <input asp-for="Username" placeholder="kullanici.adi" />
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Şifre</label>
+                <input asp-for="Password" type="password" placeholder="••••••••" />
+            </div>
+
+            <button type="submit">
+                <i class="fa-solid fa-arrow-right-to-bracket"></i> Giriş Yap
+            </button>
+        </form>
+
+        @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+        {
+            <div class="error-message">
+                <i class="fa-solid fa-circle-exclamation"></i> @Model.ErrorMessage
+            </div>
+        }
+    </div>
+</div>

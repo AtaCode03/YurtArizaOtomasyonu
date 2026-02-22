@@ -1,0 +1,114 @@
+﻿@page
+@model WebApplication1.Pages.StudentDashboardModel
+@{
+    ViewData["Title"] = "Öğrenci Paneli";
+}
+
+<div class="page-header">
+    <h2><i class="fa-solid fa-graduation-cap"></i> Öğrenci Paneli</h2>
+    <p>Arıza bildirimlerinizi buradan yönetebilirsiniz</p>
+</div>
+
+<div class="stats-row fade-in">
+    <div class="stat-card purple">
+        <div class="stat-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+        <div class="stat-number">@Model.MyFaults.Count</div>
+        <div class="stat-label">Toplam Arıza</div>
+    </div>
+    <div class="stat-card orange">
+        <div class="stat-icon"><i class="fa-solid fa-clock"></i></div>
+        <div class="stat-number">@Model.MyFaults.Count(f => f.Status.ToLower() == "beklemede")</div>
+        <div class="stat-label">Beklemede</div>
+    </div>
+    <div class="stat-card green">
+        <div class="stat-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <div class="stat-number">@Model.MyFaults.Count(f => f.Status.ToLower() == "çözüldü" || f.Status.ToLower() == "cozuldu")</div>
+        <div class="stat-label">Çözüldü</div>
+    </div>
+</div>
+
+<div class="dashboard-grid">
+    <div class="glass-card fade-in fade-in-delay-1">
+        <div class="section-title">
+            <span class="icon purple"><i class="fa-solid fa-pen-to-square"></i></span>
+            Yeni Arıza Bildir
+        </div>
+
+        <form method="post">
+            <div class="form-group">
+                <label class="form-label">Kategori</label>
+                <select asp-for="NewFault.CategoryId" asp-items="Model.Categories">
+                    <option value="">-- Kategori Seçiniz --</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Açıklama</label>
+                <textarea asp-for="NewFault.Description" placeholder="Arızanızı detaylı olarak açıklayınız..."></textarea>
+            </div>
+
+            <button type="submit">
+                <i class="fa-solid fa-paper-plane"></i> Arıza Bildir
+            </button>
+        </form>
+    </div>
+
+    <div class="glass-card fade-in fade-in-delay-2">
+        <div class="section-title">
+            <span class="icon green"><i class="fa-solid fa-list"></i></span>
+            Arızalarım
+        </div>
+
+        @if (Model.MyFaults.Any())
+        {
+            <div style="overflow-x: auto; border-radius: var(--radius-md);">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kategori</th>
+                            <th>Açıklama</th>
+                            <th>Durum</th>
+                            <th>Tarih</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var fault in Model.MyFaults.OrderByDescending(f => f.CreatedAt))
+                        {
+                            <tr>
+                                <td>
+                                    <strong>@fault.FaultCategory?.CategoryName</strong>
+                                </td>
+                                <td style="max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                                    @fault.Description
+                                </td>
+                                <td>
+                                    @{
+                                        var statusLower = fault.Status?.ToLower() ?? "";
+                                        var badgeClass = statusLower switch
+                                        {
+                                            "beklemede" => "badge-beklemede",
+                                            "çözüldü" or "cozuldu" => "badge-cozuldu",
+                                            _ => "badge-beklemede"
+                                        };
+                                    }
+                                    <span class="badge @badgeClass">@fault.Status</span>
+                                </td>
+                                <td style="color: var(--text-muted); font-size: 0.8rem;">
+                                    @fault.CreatedAt.ToString("dd.MM.yyyy HH:mm")
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="empty-state">
+                <div class="empty-icon"><i class="fa-regular fa-face-smile"></i></div>
+                <p>Henüz bir arıza bildirimi yok.</p>
+                <p style="font-size: 0.8rem; margin-top: 0.3rem;">Soldaki formu kullanarak yeni arıza bildirebilirsiniz.</p>
+            </div>
+        }
+    </div>
+</div>

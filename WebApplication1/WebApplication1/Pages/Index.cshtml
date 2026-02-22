@@ -1,0 +1,39 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<div class="page-header" style="padding: 2.5rem 0 1rem; text-align: center;">
+    <h1 style="justify-content: center;"><i class="fa-solid fa-building"></i> Yurt Arıza Takip Sistemi</h1>
+    <p>Yurt arızalarınızı kolayca bildirin, takip edin ve çözüme kavuşturun.</p>
+</div>
+
+<div class="stats-row fade-in">
+    <div class="stat-card purple">
+        <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+        <div class="stat-label" style="margin-top: 0.3rem;">Hızlı Bildirim</div>
+        <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.4rem;">Arızanızı saniyeler içinde bildirin</p>
+    </div>
+    <div class="stat-card green">
+        <div class="stat-icon"><i class="fa-solid fa-list-check"></i></div>
+        <div class="stat-label" style="margin-top: 0.3rem;">Takip</div>
+        <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.4rem;">Tüm arızalarınızı anlık olarak izleyin</p>
+    </div>
+    <div class="stat-card orange">
+        <div class="stat-icon"><i class="fa-solid fa-wrench"></i></div>
+        <div class="stat-label" style="margin-top: 0.3rem;">Çözüm</div>
+        <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.4rem;">Temizlik ekibimiz hızlıca müdahale eder</p>
+    </div>
+    <div class="stat-card blue">
+        <div class="stat-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="stat-label" style="margin-top: 0.3rem;">Güvenli</div>
+        <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.4rem;">Verileriniz güvenle saklanır</p>
+    </div>
+</div>
+
+<div style="text-align: center; margin-top: 1.5rem;">
+    <a asp-page="/Login" class="btn-primary" style="text-decoration:none; display:inline-flex; padding: 0.75rem 2rem; border-radius: var(--radius-lg);">
+        <i class="fa-solid fa-right-to-bracket"></i> Giriş Yap
+    </a>
+</div>

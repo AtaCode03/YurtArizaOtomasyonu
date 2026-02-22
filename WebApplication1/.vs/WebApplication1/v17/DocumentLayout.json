@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\models\\fault.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\fault.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\pages\\studentdashboard.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\studentdashboard.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\pages\\studentdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\studentdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\models\\cleaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\cleaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\pages\\cleanerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\cleanerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|c:\\users\\ataka\\onedrive\\desktop\\yurtariza\\webapplication1\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ABC419F0-5636-4EEF-9D5B-6903FDAC2CCE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentDashboard.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\StudentDashboard.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\StudentDashboard.cshtml.cs",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\StudentDashboard.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\StudentDashboard.cshtml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T12:21:29.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T17:08:57.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fault.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Models\\Fault.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Fault.cs",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Models\\Fault.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Fault.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:53:30.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cleaner.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Models\\Cleaner.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Cleaner.cs",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Models\\Cleaner.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Cleaner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:52:58.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Models\\Student.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:52:35.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Models\\User.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:52:03.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:54:20.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\StudentDashboard.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\StudentDashboard.cshtml",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\StudentDashboard.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\StudentDashboard.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-21T18:33:43.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CleanerDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\CleanerDashboard.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\CleanerDashboard.cshtml",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\CleanerDashboard.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\CleanerDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-21T18:33:25.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Pages\\Login.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-21T17:01:14.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:55:00.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.json",
+              "ToolTip": "C:\\Users\\ataka\\OneDrive\\Desktop\\YurtAriza\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-21T16:49:15.95Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

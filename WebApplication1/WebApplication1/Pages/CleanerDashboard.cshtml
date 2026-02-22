@@ -1,0 +1,111 @@
+﻿@page
+@model WebApplication1.Pages.CleanerDashboardModel
+@{
+    ViewData["Title"] = "Temizlik Görevlisi Paneli";
+}
+
+<div class="page-header">
+    <h2><i class="fa-solid fa-broom"></i> Temizlik Görevlisi Paneli</h2>
+    <p>Size atanan arızaları buradan görüntüleyip yönetebilirsiniz</p>
+</div>
+
+<div class="stats-row fade-in">
+    <div class="stat-card purple">
+        <div class="stat-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+        <div class="stat-number">@Model.AssignedFaults.Count</div>
+        <div class="stat-label">Toplam Arıza</div>
+    </div>
+    <div class="stat-card orange">
+        <div class="stat-icon"><i class="fa-solid fa-clock"></i></div>
+        <div class="stat-number">@Model.AssignedFaults.Count(f => f.Status.ToLower() == "beklemede")</div>
+        <div class="stat-label">Beklemede</div>
+    </div>
+    <div class="stat-card green">
+        <div class="stat-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <div class="stat-number">@Model.AssignedFaults.Count(f => f.Status.ToLower() == "çözüldü" || f.Status.ToLower() == "cozuldu")</div>
+        <div class="stat-label">Çözüldü</div>
+    </div>
+</div>
+
+<div class="glass-card fade-in fade-in-delay-1">
+    <div class="section-title">
+        <span class="icon orange"><i class="fa-solid fa-list-check"></i></span>
+        Arıza Listesi
+    </div>
+
+    @if (Model.AssignedFaults.Any())
+    {
+        <div style="overflow-x: auto; border-radius: var(--radius-md);">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Öğrenci</th>
+                        <th>Oda</th>
+                        <th>Kategori</th>
+                        <th>Açıklama</th>
+                        <th>Durum</th>
+                        <th>Tarih</th>
+                        <th>İşlem</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var fault in Model.AssignedFaults.OrderByDescending(f => f.CreatedAt))
+                    {
+                        <tr>
+                            <td style="color: var(--text-muted);">#@fault.FaultId</td>
+                            <td>
+                                <strong>@fault.Student?.FirstName @fault.Student?.LastName</strong>
+                            </td>
+                            <td>@fault.Student?.Room?.RoomNumber</td>
+                            <td>@fault.FaultCategory?.CategoryName</td>
+                            <td style="max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                                @fault.Description
+                            </td>
+                            <td>
+                                @{
+                                    var statusLower = fault.Status?.ToLower() ?? "";
+                                    var badgeClass = statusLower switch
+                                    {
+                                        "beklemede" => "badge-beklemede",
+                                        "çözüldü" or "cozuldu" => "badge-cozuldu",
+                                        _ => "badge-beklemede"
+                                    };
+                                }
+                                <span class="badge @badgeClass">@fault.Status</span>
+                            </td>
+                            <td style="color: var(--text-muted); font-size: 0.8rem;">
+                                @fault.CreatedAt.ToString("dd.MM.yyyy HH:mm")
+                            </td>
+                            <td>
+                                @if (fault.Status?.ToLower() == "beklemede")
+                                {
+                                    <form method="post" asp-page-handler="Resolve" style="display:inline;">
+                                        <input type="hidden" name="faultId" value="@fault.FaultId" />
+                                        <button type="submit" class="btn-secondary" style="font-size: 0.76rem; padding: 0.3rem 0.7rem;">
+                                            <i class="fa-solid fa-check"></i> Çözüldü
+                                        </button>
+                                    </form>
+                                }
+                                else
+                                {
+                                    <span style="color: var(--accent-secondary); font-size: 0.8rem;">
+                                        <i class="fa-solid fa-check-double"></i> Tamamlandı
+                                    </span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">
+            <div class="empty-icon"><i class="fa-regular fa-face-smile"></i></div>
+            <p>Şu an bekleyen arıza bulunmuyor.</p>
+            <p style="font-size: 0.8rem; margin-top: 0.3rem;">Tüm arızalar çözülmüş durumda!</p>
+        </div>
+    }
+</div>
